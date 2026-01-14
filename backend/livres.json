@@ -1,0 +1,52 @@
+[
+  {
+    "titre": "L'Étranger",
+    "auteur": "Albert Camus",
+    "date": "1942-05-19"
+  },
+  {
+    "titre": "1984",
+    "auteur": "George Orwell",
+    "date": "1949-06-08"
+  },
+  {
+    "titre": "Le Petit Prince",
+    "auteur": "Antoine de Saint-Exupéry",
+    "date": "1943-04-06"
+  },
+  {
+    "titre": "Fahrenheit 451",
+    "auteur": "Ray Bradbury",
+    "date": "1953-10-19"
+  },
+  {
+    "titre": "Dune",
+    "auteur": "Frank Herbert",
+    "date": "1965-08-01"
+  },
+  {
+    "titre": "La Peste",
+    "auteur": "Albert Camus",
+    "date": "1947-06-10"
+  },
+  {
+    "titre": "Le Seigneur des Anneaux",
+    "auteur": "J.R.R. Tolkien",
+    "date": "1954-07-29"
+  },
+  {
+    "titre": "Harry Potter à l'école des sorciers",
+    "auteur": "J.K. Rowling",
+    "date": "1997-06-26"
+  },
+  {
+    "titre": "Neuromancien",
+    "auteur": "William Gibson",
+    "date": "1984-07-01"
+  },
+  {
+    "titre": "La Route",
+    "auteur": "Cormac McCarthy",
+    "date": "2006-09-26"
+  }
+]
